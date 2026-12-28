@@ -365,6 +365,9 @@
       "tooManySections": "A watchlist can have at most {{max}} sections",
       "tooManyAlerts": "A watchlist security can have at most {{max}} alerts"
     },
+    "trackedSecurities": {
+      "tooMany": "You can track up to {{max}} securities."
+    },
     "watchlistAlert": {
       "closeAbove": "{{symbol}} closed above {{price}} {{currency}}",
       "closeBelow": "{{symbol}} closed below {{price}} {{currency}}",
@@ -1017,6 +1020,8 @@
   "auth": {
     "errors": {
       "passwordAlreadySet": "Votre compte possède déjà un mot de passe.",
+      "emailCodeSignInOnly": "Emailed codes can only be used to finish signing in.",
+      "emailCodeNotSent": "We couldn't send the code. Try again, or use your authenticator app or a backup code.",
       "passwordTooShort": "Le mot de passe est trop court.",
       "passwordTooLong": "Le mot de passe est trop long.",
       "reauthenticationRequired": "Pour votre sécurité, reconnectez-vous pour effectuer cette modification.",
@@ -1121,5 +1126,8 @@
       "notificationSettings": "Notification settings",
       "help": "Help"
     }
+  },
+  "review": {
+    "itemNotFound": "This has changed since you opened it. Check it and save again."
   }
 }

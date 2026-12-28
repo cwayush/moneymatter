@@ -365,6 +365,9 @@
       "tooManySections": "Zoznam sledovaných môže mať najviac {{max}} sekcií",
       "tooManyAlerts": "Cenný papier v zozname sledovaných môže mať najviac {{max}} upozornení"
     },
+    "trackedSecurities": {
+      "tooMany": "Maximálny počet sledovaných cenných papierov: {{max}}."
+    },
     "watchlistAlert": {
       "closeAbove": "{{symbol}} zatvoril nad {{price}} {{currency}}",
       "closeBelow": "{{symbol}} zatvoril pod {{price}} {{currency}}",
@@ -1017,6 +1020,8 @@
   "auth": {
     "errors": {
       "passwordAlreadySet": "Váš účet už má heslo.",
+      "emailCodeSignInOnly": "Kódy zaslané emailom možno použiť iba na dokončenie prihlásenia.",
+      "emailCodeNotSent": "Kód sa nepodarilo odoslať. Skúste to znova alebo použite overovaciu aplikáciu či záložný kód.",
       "passwordTooShort": "Heslo je príliš krátke.",
       "passwordTooLong": "Heslo je príliš dlhé.",
       "reauthenticationRequired": "Z bezpečnostných dôvodov sa na vykonanie tejto zmeny prihláste znova.",
@@ -1121,5 +1126,8 @@
       "notificationSettings": "Nastavenia oznámení",
       "help": "Pomocník"
     }
+  },
+  "review": {
+    "itemNotFound": "Táto položka sa od otvorenia zmenila. Skontrolujte ju a uložte znova."
   }
 }

@@ -386,6 +386,7 @@
       "deletePlanTitle": "Zmazať plánovanú transakciu?",
       "deletePlanDescription": "V koši zostane 30 dní, dovtedy ju môžete obnoviť.",
       "plansLoadFailed": "Plánované transakcie sa nepodarilo načítať",
+      "loansLoadFailed": "Couldn't load upcoming loan payments",
       "confirmAction": "Potvrdiť",
       "confirmTooltip": "Peniaze sa presunuli — zaznamenajte to a aktualizujte zostatok",
       "confirmPlanSuccess": "Plán zaznamenaný — zostatok aktualizovaný",

@@ -365,6 +365,9 @@
       "tooManySections": "Una watchlist può avere al massimo {{max}} sezioni",
       "tooManyAlerts": "Un titolo della watchlist può avere al massimo {{max}} avvisi"
     },
+    "trackedSecurities": {
+      "tooMany": "È possibile monitorare fino a {{max}} titoli."
+    },
     "watchlistAlert": {
       "closeAbove": "{{symbol}} ha chiuso sopra {{price}} {{currency}}",
       "closeBelow": "{{symbol}} ha chiuso sotto {{price}} {{currency}}",
@@ -1017,6 +1020,8 @@
   "auth": {
     "errors": {
       "passwordAlreadySet": "Il profilo ha già una password.",
+      "emailCodeSignInOnly": "I codici inviati via email possono essere usati solo per completare l'accesso.",
+      "emailCodeNotSent": "Impossibile inviare il codice. Riprovare oppure usare l'app di autenticazione o un codice di backup.",
       "passwordTooShort": "La password è troppo corta.",
       "passwordTooLong": "La password è troppo lunga.",
       "reauthenticationRequired": "Per motivi di sicurezza, accedere di nuovo per effettuare questa modifica.",
@@ -1121,5 +1126,8 @@
       "notificationSettings": "Impostazioni delle notifiche",
       "help": "Aiuto"
     }
+  },
+  "review": {
+    "itemNotFound": "L'elemento è cambiato da quando è stato aperto. Controllarlo e salvare di nuovo."
   }
 }

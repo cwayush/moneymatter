@@ -32,7 +32,8 @@
       "unarchive": "Ripristina",
       "learnMore": "Maggiori informazioni",
       "undo": "Annulla",
-      "more": "Altro"
+      "more": "Altro",
+      "continue": "Continua"
     },
     "ui": {
       "close": "Chiudi",

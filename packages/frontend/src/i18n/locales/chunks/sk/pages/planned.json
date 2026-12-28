@@ -219,6 +219,7 @@
       "suggestError": "Navrhnuté zhody sa nepodarilo načítať",
       "linkSuccess": "Transakcie boli úspešne prepojené",
       "linkError": "Transakcie sa nepodarilo prepojiť",
+      "emptyPeriod": "Nothing due in this period",
       "emptyState": {
         "title": "Zatiaľ žiadne pravidelné platby",
         "description": "Pridajte prvý pravidelný poplatok alebo účet a začnite sledovať pravidelné platby"
@@ -408,6 +409,13 @@
           "notesEmpty": "Žiadne",
           "tagsMore": "+{count} ďalších"
         }
+      },
+      "loans": {
+        "noPlannedPayment": "No planned payment",
+        "noPaymentDay": "No payment day",
+        "emptyTitle": "No loans to pay",
+        "emptyDescription": "Add a loan to see its next payment here.",
+        "loadError": "Couldn't load your loans."
       }
     }
   }
